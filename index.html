@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The State Game</title>
+  <meta name="theme-color" content="#3b5bdb">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+  <link rel="apple-touch-icon" href="img/icon-180.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar">
+    <span class="title" id="home-link" title="Home">🗺️ The State Game</span>
+    <span class="spacer"></span>
+    <span class="chip" id="stat-stars" title="Stars">⭐ 0</span>
+    <span class="chip" id="stat-points" title="Points">🏅 0</span>
+    <span class="chip" id="stat-streak" title="Answers right in a row">🔥 0</span>
+    <button class="iconbtn" id="sound-btn" title="All sounds on/off">🔊</button>
+    <button class="iconbtn" id="voice-btn" title="Teacher voice on/off">🗣️</button>
+    <button class="iconbtn" id="parent-btn" title="Grown-ups">⚙️</button>
+  </header>
+  <div id="save-warning" hidden>Progress can't be saved on this computer right now. Your stars will be lost when you close the game.</div>
+  <main id="screen"></main>
+  <div id="toast" hidden></div>
+  <canvas id="confetti"></canvas>
+
+  <!-- Plain scripts (no modules) so the game works when you double-click this file. -->
+  <script src="js/data-map.js"></script>
+  <script src="js/data-states.js"></script>
+  <script src="js/data-extras.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/confetti.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/screens.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Safety net: if a game file didn't load (for example a dropped connection), say so instead of acting broken.
+    if (!(window.MAP_DATA && window.STATES && window.REGIONS && window.Engine && window.Store && window.Sound &&
+          window.GameMap && window.Screens && window.App && document.querySelector("#screen").children.length)) {
+      document.getElementById("screen").innerHTML = '<div class="card" style="max-width:560px;margin:40px auto;text-align:center">' +
+        '<h2>Part of the game did not finish loading.</h2><p>Please reload the page (press F5, or pull down on a tablet).</p>' +
+        '<p class="muted">If this keeps happening, make sure the whole game folder was copied, including the js, css, and audio folders.</p></div>';
+    }
+  </script>
+</body>
+</html>

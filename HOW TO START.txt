@@ -1,0 +1,86 @@
+THE STATE GAME - HOW TO START
+=============================
+
+TO PLAY
+  1. Open this folder.
+  2. Double-click "The State Game.html".
+  3. It opens in the web browser (Edge, Chrome, Firefox, or Safari).
+  4. Type the student's name and click "Start".
+  No internet is needed. Nothing needs to be installed.
+
+  If it opens in something strange: right-click "The State Game.html" -> "Open with" ->
+  choose Microsoft Edge or Google Chrome.
+
+  Tip: once it's open, press Ctrl+D to bookmark it, so it's easy to open next time.
+
+DESKTOP SHORTCUT WITH THE GAME'S OWN ICON (Windows, about 1 minute)
+  A web page file always shows the browser's icon, but a shortcut can have the game's map icon.
+  Make the shortcut on the computer that will play the game (a shortcut remembers where the
+  game folder is, so it can't be copied from another computer).
+  1. Put the game folder where it will stay (for example in Documents).
+  2. Right-click "The State Game.html" -> "Show more options" (Windows 11) ->
+     "Send to" -> "Desktop (create shortcut)".
+  3. On the desktop, right-click the new shortcut -> "Properties" -> "Change Icon..." ->
+     "Browse..." -> open the game folder -> "img" -> choose "the-state-game.ico" -> OK -> OK.
+  4. Right-click the shortcut -> "Rename" -> type: The State Game
+  If you move the game folder later, make the shortcut again.
+
+COPYING TO ANOTHER COMPUTER (thumb drive)
+  1. Copy the WHOLE game folder to the thumb drive (or use the
+     "The State Game.zip" file and unzip it on the other computer).
+     The folders needed to play are: audio, css, img, js, plus "The State Game.html".
+  2. On the other computer, copy the folder onto the computer itself
+     (for example to Documents or the Desktop). Running it from the computer
+     is best. If it runs from the thumb drive, progress depends on the drive.
+  3. Double-click "The State Game.html" inside the copied folder.
+  Copying a newer version over the old folder keeps the student's progress (progress is
+  saved in the browser, not in the folder), as long as they keep using the same browser.
+
+PLAYERS AND SAVING
+  - Each student types their name on the first screen. Each name gets its own
+    stars and progress, so brothers, sisters, or friends can share one computer.
+    To switch, click "Change player" on the home screen (or pick a name on the first screen).
+  - Stars, points, and progress save automatically after every answer.
+  - Progress is saved in that browser on that computer. If the student switches
+    browsers (Edge vs Chrome) or computers, they start fresh there.
+  - If the browser is set to "clear cookies and site data when closing", progress
+    will be erased each time. If a yellow warning bar appears at the top, saving isn't working.
+  - Leaving in the middle of a test means that test starts over next time.
+
+SOUND AND VOICE
+  - 🔊 (top right) turns ALL sounds on or off.
+  - 🗣️ turns just the teacher voice on or off (sound effects stay on).
+  - The teacher voice reads each state's card and memory trick, and cheers now and then.
+    The "Hear it" buttons always read aloud, even when the voice is switched off.
+
+HOW THE GAME WORKS
+  - 7 regions, in the teacher's order. All are open, so students can jump to any region.
+  - Each region has 4 stages: Learn, Find It, Capitals Ladder, Test-Style Practice.
+  - Region Test: 70% to pass. It also includes review from earlier regions.
+    A region test can be taken at any time; passing it counts even without the stages.
+  - Below 70%, the game shows what was missed and runs "Fix my mistakes" practice.
+  - After all 7 region tests: the Final Boss test (60 answers, all 50 states, 70% to pass).
+  - "Final Test Practice" on the home screen is open anytime.
+  - The 60-second challenges and EXTRA POINTS questions earn bonus stars and never hurt the score.
+
+FOR GROWN-UPS (gear button, top right; type the word PARENT)
+  - Unlock the Final Boss early (for example before the final test).
+  - Reset the current player's progress.
+  - Test dates: the game starts with no test dates. Add a date for each region test and
+    the final test to show a countdown banner on the home screen, or switch it off completely. Each player has their own dates. The banner shows
+    the next 3 upcoming tests; dates that have passed disappear by themselves.
+  - Memory tricks are listed in docs/MEMORY-TRICKS.md. Change them in js/data-states.js.
+
+NOTE ON THE MAP NUMBERS
+  The numbers match the class's big numbered map (1 = Maine ... 50 = Alaska, 51 = Hawaii).
+  #11 is Washington, D.C. (shown on the map, but never asked, since it isn't a state) and #12 is Maryland.
+
+WORKS IN
+  Tested in Microsoft Edge, Google Chrome, Firefox, and Safari's engine, on computer,
+  tablet, and phone screen sizes. Not yet tried on a real iPhone, iPad, or Mac.
+  On an iPhone or iPad, flip the ring/silent switch off if there's no sound.
+
+CREDITS (all free to use and share)
+  Map: U.S. Census Bureau 2017 state boundaries, via the free "us-atlas" package (ISC license).
+  Sound effects: Kenney (www.kenney.nl), "Interface Sounds" and "Music Jingles", public domain (CC0).
+  Teacher voice: recorded with Kokoro (Apache 2.0 license), voice "Heart".
